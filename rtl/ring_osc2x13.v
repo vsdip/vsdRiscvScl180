@@ -1,5 +1,5 @@
 `ifdef SIM
-`include "/home/dhanvanti/scl_pdk_v2/stdlib/fs120/verilog/vcs_sim_model/tsl18fs120_scl.v"
+`include "/home/Synopsys/pdk/SCL_PDK_3/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/6M1L/verilog/vcs_sim_model/tsl18fs120_scl.v"
 `endif
 `include "dummy_scl180_conb_1.v"
 // SPDX-FileCopyrightText: 2025 Efabless Corporation/VSD

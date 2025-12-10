@@ -1,11 +1,21 @@
+Information: Building the design 'chip_io'. (HDL-193)
+Error:  Source file for 'chip_io' was not analyzed by this release of the compiler; re-analyze it. (ELAB-343)
+*** Presto compilation terminated with 1 errors. ***
+Information: Building the design 'dummy_por'. (HDL-193)
+Warning:  File /home/risc_user1/work/vsdRiscvScl180/synthesis/work_folder/dummy_por-verilog.pvl not found, or does not contain a usable description of dummy_por. (ELAB-320)
+Presto compilation completed successfully.
+Warning: Unable to resolve reference 'chip_io' in 'vsdcaravel'. (LINK-5)
+Warning: Unable to resolve reference 'dummy_por' in 'caravel_core'. (LINK-5)
 Information: Updating design information... (UID-85)
 Information: Timing loop detected. (OPT-150)
-	chip_core/housekeeping/U379/I chip_core/housekeeping/U379/Z chip_core/housekeeping/U286/I chip_core/housekeeping/U286/Z chip_core/housekeeping/wbbd_sck_reg/CP chip_core/housekeeping/wbbd_sck_reg/QN chip_core/housekeeping/U3798/I chip_core/housekeeping/U3798/ZN chip_core/housekeeping/U3794/I0 chip_core/housekeeping/U3794/Z chip_core/housekeeping/U400/I chip_core/housekeeping/U400/Z chip_core/housekeeping/U390/I chip_core/housekeeping/U390/Z chip_core/housekeeping/U318/I chip_core/housekeeping/U318/Z chip_core/housekeeping/U278/I chip_core/housekeeping/U278/Z chip_core/housekeeping/pll_ena_reg/CP chip_core/housekeeping/pll_ena_reg/Q chip_core/pll/U29/A2 chip_core/pll/U29/ZN chip_core/pll/ringosc/iss/U4/I chip_core/pll/ringosc/iss/U4/ZN chip_core/pll/ringosc/iss/reseten0/EN chip_core/pll/ringosc/iss/reseten0/ZN chip_core/pll/pll_control/tval_reg[6]/CP chip_core/pll/pll_control/tval_reg[6]/Q chip_core/pll/pll_control/U142/I chip_core/pll/pll_control/U142/ZN chip_core/pll/pll_control/U31/A chip_core/pll/pll_control/U31/ZN chip_core/pll/pll_control/U30/A chip_core/pll/pll_control/U30/ZN chip_core/pll/pll_control/U29/A chip_core/pll/pll_control/U29/ZN chip_core/pll/pll_control/U28/A1 chip_core/pll/pll_control/U28/ZN chip_core/pll/pll_control/U27/I chip_core/pll/pll_control/U27/ZN chip_core/pll/pll_control/U26/A chip_core/pll/pll_control/U26/ZN chip_core/pll/pll_control/U23/A1 chip_core/pll/pll_control/U23/ZN chip_core/pll/pll_control/U22/A chip_core/pll/pll_control/U22/ZN chip_core/pll/U7/I0 chip_core/pll/U7/Z chip_core/pll/ringosc/dstage[5].id/U1/I chip_core/pll/ringosc/dstage[5].id/U1/ZN chip_core/pll/ringosc/dstage[5].id/delayen0/EN chip_core/pll/ringosc/dstage[5].id/delayen0/ZN chip_core/clock_ctrl/ext_clk_syncd_reg/CP chip_core/clock_ctrl/ext_clk_syncd_reg/Q chip_core/clock_ctrl/U9/I1 chip_core/clock_ctrl/U9/Z chip_core/clock_ctrl/U8/I0 chip_core/clock_ctrl/U8/Z chip_core/U1/I chip_core/U1/Z 
+	chip_core/housekeeping/U223/I chip_core/housekeeping/U223/Z chip_core/housekeeping/U194/I chip_core/housekeeping/U194/Z chip_core/housekeeping/wbbd_sck_reg/CP chip_core/housekeeping/wbbd_sck_reg/QN chip_core/housekeeping/U3071/I chip_core/housekeeping/U3071/ZN chip_core/housekeeping/U3066/I0 chip_core/housekeeping/U3066/Z chip_core/housekeeping/U236/I chip_core/housekeeping/U236/Z chip_core/housekeeping/U233/I chip_core/housekeeping/U233/Z chip_core/housekeeping/U220/I chip_core/housekeeping/U220/Z chip_core/housekeeping/U184/I chip_core/housekeeping/U184/Z chip_core/housekeeping/pll_ena_reg/CP chip_core/housekeeping/pll_ena_reg/Q chip_core/pll/U29/A2 chip_core/pll/U29/ZN chip_core/pll/ringosc/iss/U4/I chip_core/pll/ringosc/iss/U4/ZN chip_core/pll/ringosc/iss/reseten0/EN chip_core/pll/ringosc/iss/reseten0/ZN chip_core/pll/pll_control/tval_reg[6]/CP chip_core/pll/pll_control/tval_reg[6]/Q chip_core/pll/pll_control/U122/I chip_core/pll/pll_control/U122/ZN chip_core/pll/pll_control/U29/A chip_core/pll/pll_control/U29/ZN chip_core/pll/pll_control/U28/A chip_core/pll/pll_control/U28/ZN chip_core/pll/pll_control/U27/A chip_core/pll/pll_control/U27/ZN chip_core/pll/pll_control/U26/A1 chip_core/pll/pll_control/U26/ZN chip_core/pll/pll_control/U25/A chip_core/pll/pll_control/U25/ZN chip_core/pll/pll_control/U22/A1 chip_core/pll/pll_control/U22/ZN chip_core/pll/pll_control/U21/A chip_core/pll/pll_control/U21/ZN chip_core/pll/pll_control/U7/I chip_core/pll/pll_control/U7/ZN chip_core/pll/U7/I0 chip_core/pll/U7/Z chip_core/pll/ringosc/dstage[5].id/U1/I chip_core/pll/ringosc/dstage[5].id/U1/ZN chip_core/pll/ringosc/dstage[5].id/delayen0/EN chip_core/pll/ringosc/dstage[5].id/delayen0/ZN chip_core/clock_ctrl/ext_clk_syncd_reg/CP chip_core/clock_ctrl/ext_clk_syncd_reg/Q chip_core/clock_ctrl/U9/I1 chip_core/clock_ctrl/U9/Z chip_core/clock_ctrl/U8/I0 chip_core/clock_ctrl/U8/Z chip_core/U1/I chip_core/U1/Z 
 Information: Timing loop detected. (OPT-150)
-	chip_core/housekeeping/U319/I chip_core/housekeeping/U319/Z chip_core/housekeeping/U283/I chip_core/housekeeping/U283/Z chip_core/housekeeping/gpio_configure_reg[3][3]/CP chip_core/housekeeping/gpio_configure_reg[3][3]/Q chip_core/housekeeping/U3799/A1 chip_core/housekeeping/U3799/ZN chip_core/housekeeping/U3796/A2 chip_core/housekeeping/U3796/ZN chip_core/housekeeping/U3795/A2 chip_core/housekeeping/U3795/ZN chip_core/housekeeping/U3794/I1 chip_core/housekeeping/U3794/Z chip_core/housekeeping/U400/I chip_core/housekeeping/U400/Z chip_core/housekeeping/U390/I chip_core/housekeeping/U390/Z 
+	chip_core/housekeeping/U186/I chip_core/housekeeping/U186/Z chip_core/housekeeping/gpio_configure_reg[3][3]/CP chip_core/housekeeping/gpio_configure_reg[3][3]/Q chip_core/housekeeping/U3072/A1 chip_core/housekeeping/U3072/ZN chip_core/housekeeping/U3068/A1 chip_core/housekeeping/U3068/ZN chip_core/housekeeping/U3067/A2 chip_core/housekeeping/U3067/ZN chip_core/housekeeping/U3066/I1 chip_core/housekeeping/U3066/Z chip_core/housekeeping/U236/I chip_core/housekeeping/U236/Z chip_core/housekeeping/U233/I chip_core/housekeeping/U233/Z chip_core/housekeeping/U220/I chip_core/housekeeping/U220/Z 
 Warning: Disabling timing arc between pins 'CP' and 'Q' on cell 'chip_core/pll/pll_control/tval_reg[6]'
          to break a timing loop. (OPT-314)
 Warning: Disabling timing arc between pins 'CP' and 'Q' on cell 'chip_core/housekeeping/gpio_configure_reg[3][3]'
+         to break a timing loop. (OPT-314)
+Warning: Disabling timing arc between pins 'CP' and 'Q' on cell 'chip_core/housekeeping/hkspi_disable_reg'
          to break a timing loop. (OPT-314)
 Warning: Disabling timing arc between pins 'CP' and 'Q' on cell 'chip_core/pll/pll_control/tval_reg[4]'
          to break a timing loop. (OPT-314)
@@ -31,8 +41,6 @@ Warning: Disabling timing arc between pins 'CP' and 'Q' on cell 'chip_core/clock
          to break a timing loop. (OPT-314)
 Warning: Disabling timing arc between pins 'CP' and 'QN' on cell 'chip_core/housekeeping/wbbd_sck_reg'
          to break a timing loop. (OPT-314)
-Warning: Disabling timing arc between pins 'CP' and 'Q' on cell 'chip_core/housekeeping/hkspi_disable_reg'
-         to break a timing loop. (OPT-314)
 Warning: Disabling timing arc between pins 'CP' and 'QN' on cell 'chip_core/housekeeping/wbbd_busy_reg'
          to break a timing loop. (OPT-314)
 Warning: Disabling timing arc between pins 'CP' and 'Q' on cell 'chip_core/clock_ctrl/divider2/syncN_reg[1]'
@@ -47,15 +55,15 @@ Warning: Disabling timing arc between pins 'CP' and 'Q' on cell 'chip_core/clock
 ****************************************
 Report : qor
 Design : vsdcaravel
-Version: T-2022.03-SP5-6
-Date   : Tue Feb 11 18:32:59 2025
+Version: T-2022.03-SP5
+Date   : Wed Dec 10 19:59:14 2025
 ****************************************
 
 
   Timing Path Group (none)
   -----------------------------------
-  Levels of Logic:              59.00
-  Critical Path Length:          8.76
+  Levels of Logic:               1.00
+  Critical Path Length:          0.00
   Critical Path Slack:         uninit
   Critical Path Clk Period:       n/a
   Total Negative Slack:          0.00
@@ -68,14 +76,14 @@ Date   : Tue Feb 11 18:32:59 2025
 
   Cell Count
   -----------------------------------
-  Hierarchical Cell Count:       1496
-  Hierarchical Port Count:      14566
-  Leaf Cell Count:              26351
-  Buf/Inv Cell Count:            3806
-  Buf Cell Count:                 543
-  Inv Cell Count:                3266
+  Hierarchical Cell Count:       1435
+  Hierarchical Port Count:      12686
+  Leaf Cell Count:              25320
+  Buf/Inv Cell Count:            3532
+  Buf Cell Count:                 456
+  Inv Cell Count:                3081
   CT Buf/Inv Cell Count:            0
-  Combinational Cell Count:     19527
+  Combinational Cell Count:     18496
   Sequential Cell Count:         6824
   Macro Count:                      0
   -----------------------------------
@@ -83,38 +91,38 @@ Date   : Tue Feb 11 18:32:59 2025
 
   Area
   -----------------------------------
-  Combinational Area:   357559.430147
+  Combinational Area:   341951.960055
   Noncombinational Area:
-                        484149.441730
-  Buf/Inv Area:          33122.289901
-  Total Buffer Area:          8173.68
-  Total Inverter Area:       25146.19
-  Macro/Black Box Area:   5282.080254
-  Net Area:              36202.034977
+                        431036.399128
+  Buf/Inv Area:          28798.119889
+  Total Buffer Area:          7393.23
+  Total Inverter Area:       21734.19
+  Macro/Black Box Area:    100.320000
+  Net Area:              32791.102344
   -----------------------------------
-  Cell Area:            846990.952131
-  Design Area:          883192.987108
+  Cell Area:            773088.679183
+  Design Area:          805879.781527
 
 
   Design Rules
   -----------------------------------
-  Total Number of Nets:         31195
+  Total Number of Nets:         30075
   Nets With Violations:             0
   Max Trans Violations:             0
   Max Cap Violations:               0
   -----------------------------------
 
 
-  Hostname: sfalvsd
+  Hostname: nanodc.iitgn.ac.in
 
   Compile CPU Statistics
   -----------------------------------------
-  Resource Sharing:                   73.81
-  Logic Optimization:                 68.76
-  Mapping Optimization:               50.73
+  Resource Sharing:                   19.26
+  Logic Optimization:                 20.71
+  Mapping Optimization:               17.70
   -----------------------------------------
-  Overall Compile Time:              213.69
-  Overall Compile Wall Clock Time:   215.23
+  Overall Compile Time:               65.60
+  Overall Compile Wall Clock Time:    68.79
 
   --------------------------------------------------------------------
 

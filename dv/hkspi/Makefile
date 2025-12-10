@@ -16,14 +16,14 @@
 
 # removing pdk path as everything has been included in one whole directory for this example.
 # PDK_PATH = $(PDK_ROOT)/$(PDK)
-scl_io_PATH = "/home/dhanvanti/scl_pdk_v2/iolib/cio250/verilog/tsl18cio250/zero"
+scl_io_PATH = "/home/Synopsys/pdk/SCL_PDK_3/SCLPDK_V3.0_KIT/scl180/iopad/cio250/6M1L/verilog/tsl18cio250/zero"
 VERILOG_PATH = ../../
 RTL_PATH = $(VERILOG_PATH)/rtl
 BEHAVIOURAL_MODELS = ../ 
 RISCV_TYPE ?= rv32imc
 
 FIRMWARE_PATH = ../
-GCC_PATH?=/home/dhanvanti/Downloads/riscv32/bin
+GCC_PATH?=/home/risc_user1/riscv/bin
 GCC_PREFIX?=riscv32-unknown-elf
 
 SIM_DEFINES = -DFUNCTIONAL -DSIM

@@ -1,31 +1,33 @@
+Warning: Design 'vsdcaravel' has '2' unresolved references. For more detailed information, use the "link" command. (UID-341)
  
 ****************************************
 Report : area
 Design : vsdcaravel
-Version: T-2022.03-SP5-6
-Date   : Tue Feb 11 18:32:59 2025
+Version: T-2022.03-SP5
+Date   : Wed Dec 10 19:59:14 2025
 ****************************************
 
 Library(s) Used:
 
-    tsl18fs120_scl_ff (File: /home/dhanvanti/scl_pdk_v2/stdlib/fs120/liberty/lib_flow_ff/tsl18fs120_scl_ff.db)
-    tsl18cio250_typ (File: /home/dhanvanti/scl_pdk_v2/iolib/cio250/synopsys/2002.05/models/tsl18cio250_typ.db)
+    tsl18fs120_scl_ff (File: /home/Synopsys/pdk/SCL_PDK_3/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/liberty/lib_flow_ff/tsl18fs120_scl_ff.db)
 
-Number of ports:                        14629
-Number of nets:                         40000
-Number of cells:                        32118
-Number of combinational cells:          19409
-Number of sequential cells:              6922
-Number of macros/black boxes:              20
-Number of buf/inv:                       3806
+Number of ports:                        12749
+Number of nets:                         37554
+Number of cells:                        30961
+Number of combinational cells:          18422
+Number of sequential cells:              6882
+Number of macros/black boxes:              16
+Number of buf/inv:                       3532
 Number of references:                       2
 
-Combinational area:             357559.430147
-Buf/Inv area:                    33122.289901
-Noncombinational area:          484149.441730
-Macro/Black Box area:             5282.080254
-Net Interconnect area:           36202.034977
+Combinational area:             341951.960055
+Buf/Inv area:                    28798.119889
+Noncombinational area:          431036.399128
+Macro/Black Box area:              100.320000
+Net Interconnect area:           32791.102344
 
-Total cell area:                846990.952131
-Total area:                     883192.987108
+Total cell area:                773088.679183
+Total area:                     805879.781527
+
+Information: This design contains black box (unknown) components. (RPT-8)
 1

@@ -15,6 +15,7 @@
 // SPDX-License-Identifier: Apache-2.0
 
 // `default_nettype none
+`include "/home/risc_user1/work/vsdRiscvScl180/rtl/scl180_wrapper/pt3b02_wrapper.v"
 module chip_io(
 	// Package Pins
 	inout  vddio_pad,		// Common padframe/ESD supply

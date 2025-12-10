@@ -13,7 +13,7 @@
 // limitations under the License.
 // SPDX-License-Identifier: Apache-2.0
 
-`default_nettype none
+
 /*	
 	StriVe housekeeping SPI testbench.
 */
@@ -23,7 +23,7 @@
 `include "__uprj_netlists.v"
 `include "caravel_netlists.v"
 `include "spiflash.v"
-`include "tbuart.v"
+`include "/home/risc_user1/work/vsdRiscvScl180/dv/tbuart.v"
 
 module hkspi_tb;
 	reg clock;
@@ -44,7 +44,7 @@ module hkspi_tb;
 	wire flash_io3;
 
 	wire SDO;
-
+        integer i;
 	always #12.5 clock <= (clock === 1'b0);
 
 	initial begin
@@ -131,8 +131,7 @@ module hkspi_tb;
 	    end
 	endtask
 	
-	integer i;
-
+	
     // Now drive the digital signals on the housekeeping SPI
 	reg [7:0] tbdata;
 
